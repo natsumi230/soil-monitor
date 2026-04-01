@@ -1,0 +1,12 @@
+# データファイル
+*.db
+*.csv
+# Python
+__pycache__/
+*.pyc
+*.pyo
+# 環境変数・秘密情報
+.env
+config.ini
+# OS
+.DS_Store
